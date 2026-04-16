@@ -1,0 +1,21 @@
+__pycache__/
+*.py[cod]
+*.pkl
+*.pt
+*.onnx
+*.h5
+*.mp4
+*.wav
+*.mp3
+*.log
+
+# Virtual environments
+m3ak_env/
+.venv/
+venv/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/

@@ -1,0 +1,11 @@
+# M3AK Sign — station de travail (Whisper + MediaPipe + UI)
+openai-whisper>=20231117
+# NumPy 2 supprime numpy.fromstring (binaire) : soundcard PyPI pas encore à jour → rester <2 si tu ne patches pas soundcard
+numpy>=1.24.0,<2.0.0
+sounddevice>=0.4.6
+soundcard>=0.4.3
+opencv-python>=4.8.0
+mediapipe>=0.10.9
+Pillow>=10.0.0
+torch>=2.0.0
+customtkinter>=5.2.0
